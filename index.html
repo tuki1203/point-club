@@ -15,8 +15,8 @@
 <nav class="tabs section" id="tabs"><button class="active" data-tab="collect">✨ 集點</button><button data-tab="redeem">🎁 兌換</button><button data-tab="rules">📖 規則說明</button><button data-tab="chat">💬 對話連結</button><button data-tab="history">🧾 我的紀錄</button><button data-tab="admin" id="adminTab" class="hidden">⚙️ 控制端</button></nav>
 <div id="panel"></div></section>
 </main><script>
-const SUPABASE_URL='YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY='YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL='https://nctdrrnboibwzmblteyv.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_gaP_3CeMGYOs9xCXLOI-JA_Oeb2X_ac';
 const configured=!SUPABASE_URL.startsWith('YOUR_')&&!SUPABASE_ANON_KEY.startsWith('YOUR_');
 let db=null,user=null,isAdmin=false,activeTab='collect',profile=null,cache={},liveChannel=null;
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
